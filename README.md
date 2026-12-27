@@ -5,9 +5,9 @@
 <p align="center">在 Mac 和 Windows 上查看 AI 额度、Token 趋势和多台电脑的用量。</p>
 
 <p align="center">
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-macOS.zip"><strong>下载 macOS 版</strong></a>　·
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-Windows-x64.zip"><strong>Windows x64</strong></a>　·
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-Windows-ARM64.zip"><strong>Windows ARM64</strong></a>
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/CodexMeter-2.27.0-macOS.zip"><strong>下载 macOS 版</strong></a>　·
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/CodexMeter-2.27.0-Windows-x64.zip"><strong>Windows x64</strong></a>　·
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/CodexMeter-2.27.0-Windows-ARM64.zip"><strong>Windows ARM64</strong></a>
 </p>
 
 <picture>
@@ -15,7 +15,7 @@
   <img alt="Codex 小号和中号桌面卡片，显示周额度、今日 Token、每日限额与实时趋势" src="media/v2.26.0/desktop.png" width="100%">
 </picture>
 
-<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.26.0">2.26.0 图文更新说明</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/QuotaReader-1.2.0.zip">可选浏览器扩展</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">历史版本</a></p>
+<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.27.0">2.27.0 图文更新说明</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/QuotaReader-1.3.0.zip">可选浏览器扩展</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">历史版本</a></p>
 
 ## 第一次使用
 
@@ -23,7 +23,9 @@
 2. **打开用量计。** Mac 将「Codex 用量计 2.app」移到「应用程序」。Windows 双击解压后的 `CodexMeter.exe`。保留原文件名，方便后续更新。
 3. **选择平台。** 可以多选，先选的平台会作为首页。只用 Codex 就勾选 Codex。之后点「用量概览」顶部的平台名称即可切换。
 
-**已安装早期 2.26.0？** 本次沿用版本号，请重新下载上方安装包并替换原程序。更早的版本可在「设置 → 通用」检查更新。原有 Codex 配对、分组、历史记录和提醒设置会保留。
+**已有用户**　打开「设置 → 通用」检查更新。原有配对、历史记录和提醒设置会保留。使用网页同步时，请另行更新 QuotaReader。
+
+![在 25 个平台中选择常用服务，首次勾选的服务将作为首页](media/v2.27.0/platforms.png)
 
 ## 哪台电脑用了最多额度？
 
@@ -49,7 +51,7 @@
 
 **Windows 11 22H2 及以上 · 测试版**　需要在 Win + W 面板查看用量时，可另装与主程序架构一致的扩展。安装后在面板中添加「首页用量」或「固定订阅」。原有桌面卡片无需安装扩展。
 
-[小组件 x64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-Widgets-2.26.0-Windows-x64-preview.zip) · [小组件 ARM64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-Widgets-2.26.0-Windows-ARM64-preview.zip)
+[小组件 x64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/CodexMeter-Widgets-2.27.0-Windows-x64-preview.zip) · [小组件 ARM64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/CodexMeter-Widgets-2.27.0-Windows-ARM64-preview.zip)
 
 预览扩展尚未签名，未在 Windows 真机验证，仅供测试。需要 [Windows App Runtime 1.8](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads-archive#windows-app-sdk-18) 和管理员权限，安装会影响本机所有用户。请先阅读包内的「小组件安装说明.txt」。
 
@@ -64,7 +66,7 @@
 
 ![六张桌面卡片分别显示额度、余额、用量和每日限额](media/v2.26.0/subscriptions.png)
 
-## 13 个平台如何获取数据
+## 25 个平台如何获取数据
 
 | 平台 | 用量记录与额度来源 |
 | --- | --- |
@@ -75,15 +77,21 @@
 | DeepSeek Harness、ZCode | 读取本机记录。查询账户余额或套餐额度需要相应的访问密钥。 |
 | WorkBuddy、Cursor、TRAE | 读取可用的本机记录。Cursor 可导入官方 CSV，TRAE 国际版支持已有的 Tokscale 用量缓存。 |
 | 豆包 | 连接豆包或豆包工作的用量页，或手动填写。 |
+| Kimi Code、Qwen Code | 读取 CLI 记录。Kimi 可连接会员额度，Qwen 可关联实际计费账号。 |
+| Qoder、CodeBuddy、Cline、OpenClaw | 从本机日志、任务或数据库中读取已有的 Token 计数。OpenClaw 暂不读取压缩事件。 |
+| MiniMax M Plan、GLM Coding Plan、OpenRouter | 连接官方接口或官网用量页。MiniMax 与 GLM 支持选择国内站或国际站，OpenRouter 显示美元余额。 |
+| Windsurf、Kiro、百炼 Coding Plan | 通过浏览器扩展读取官网可识别的额度、积分或请求次数。 |
+
+除内置 Codex 外，订阅都支持导入最近 30 天的 CSV。表格需包含日期和 Token 总数，如 `日期,Token 合计`。同一天的记录取已有合计和导入合计中的较大值。积分、请求次数和金额保留原单位。
 
 <details>
 <summary>如何从官网用量页同步额度？</summary>
 
-1. 下载并解压 [QuotaReader 1.2.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/QuotaReader-1.2.0.zip)。在支持 Manifest V3 的 Chromium 浏览器扩展管理页，开启开发者模式，加载解压后的 `QuotaReader` 文件夹。
+1. 下载并解压 [QuotaReader 1.3.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.27.0/QuotaReader-1.3.0.zip)。在支持 Manifest V3 的 Chromium 浏览器扩展管理页，开启开发者模式，加载解压后的 `QuotaReader` 文件夹。
 2. 在用量计中将该订阅的「剩余额度」设为「浏览器自动查询」，保存后点「连接用量页」。
 3. 登录官方用量页，打开扩展，核对要同步的数字和单位。粘贴连接码后开启同步，保留此标签页。切换账号前先断开连接。
 
-扩展每 5 分钟检查一次。用量页没有显示或无法识别的数据可手动录入。仅使用本机统计时无需安装扩展。
+扩展约每 5 分钟检查一次，浏览器休眠可能延迟更新。用量页没有显示或无法识别的数据可手动录入。仅使用本机统计时无需安装扩展。
 
 </details>
 
