@@ -1,10 +1,12 @@
 <h1 align="center">AI 用量计 · CodexMeter</h1>
 
+<p align="center"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
+
 <p align="center">在 Mac 和 Windows 上查看 AI 额度、Token 趋势和多台电脑的用量。</p>
 
 <p align="center">
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-macOS.zip"><strong>下载 macOS 版</strong></a>　·　
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-Windows-x64.zip"><strong>Windows x64</strong></a>　·　
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-macOS.zip"><strong>下载 macOS 版</strong></a>　·
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-Windows-x64.zip"><strong>Windows x64</strong></a>　·
   <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-2.26.0-Windows-ARM64.zip"><strong>Windows ARM64</strong></a>
 </p>
 
@@ -21,7 +23,7 @@
 2. **打开用量计。** Mac 将「Codex 用量计 2.app」移到「应用程序」。Windows 双击解压后的 `CodexMeter.exe`。保留原文件名，方便后续更新。
 3. **选择平台。** 可以多选，先选的平台会作为首页。只用 Codex 就勾选 Codex。之后点「用量概览」顶部的平台名称即可切换。
 
-已安装旧版的用户可在「设置 → 通用」检查更新。原有 Codex 配对、分组、历史记录和提醒设置会保留。
+**已安装早期 2.26.0？** 本次沿用版本号，请重新下载上方安装包并替换原程序。更早的版本可在「设置 → 通用」检查更新。原有 Codex 配对、分组、历史记录和提醒设置会保留。
 
 ## 哪台电脑用了最多额度？
 
@@ -33,6 +35,25 @@
 </picture>
 
 **周额度剩余**来自账号读数，**本机周消耗**根据 Token 占比估算。查看项目明细、小时用量或导出 CSV，请打开「用量分析 → 本机」。
+
+## 系统小组件
+
+**首页用量**跟随当前平台和账号。**固定订阅**始终显示指定账号，可在「设置 → 多平台用量 → 订阅」中切换。两种小组件都提供小、中、大三种尺寸。用量计运行时更新本地数据，具体刷新时间由系统决定。
+
+**macOS 14 及以上**　将用量计放入「应用程序」并打开。右键点击桌面，选择「编辑小组件」，搜索「用量计」。系统小组件已包含在 Mac 下载包中。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/v2.26.0/mac-widgets-dark.png">
+  <img alt="macOS 三种尺寸的用量计小组件示例" src="media/v2.26.0/mac-widgets.png" width="100%">
+</picture>
+
+**Windows 11 22H2 及以上 · 测试版**　需要在 Win + W 面板查看用量时，可另装与主程序架构一致的扩展。安装后在面板中添加「首页用量」或「固定订阅」。原有桌面卡片无需安装扩展。
+
+[小组件 x64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-Widgets-2.26.0-Windows-x64-preview.zip) · [小组件 ARM64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.26.0/CodexMeter-Widgets-2.26.0-Windows-ARM64-preview.zip)
+
+预览扩展尚未签名，未在 Windows 真机验证，仅供测试。需要 [Windows App Runtime 1.8](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads-archive#windows-app-sdk-18) 和管理员权限，安装会影响本机所有用户。请先阅读包内的「小组件安装说明.txt」。
+
+![Windows 11 小组件模拟预览，使用 Codex 和 Gemini 示例数据](media/v2.26.0/windows-widgets.png)
 
 ## 把常用订阅放到桌面
 
@@ -72,4 +93,4 @@
 - 安装包中附有使用说明。macOS 采用本地签名，Windows 程序未使用商业证书签名。请从本仓库的 [Releases](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases) 下载。
 - 项目自有内容采用 [MITNC-1.0](LICENSE)，第三方组件和图标适用各自的[许可声明](THIRD-PARTY-NOTICES.txt)。此仓库用于发布应用和使用说明。
 
-_以上示例均使用模拟数据。桌面卡片为 macOS 外观，Windows 的字体与背景材质有所不同。_
+_以上示例均使用模拟数据。Windows 11 系统小组件为模拟预览。_
