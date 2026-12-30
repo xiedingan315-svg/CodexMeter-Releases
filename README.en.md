@@ -5,10 +5,10 @@
 <p align="center">Track AI quotas and token usage across your Macs and Windows PCs.</p>
 
 <p align="center">
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-macOS.pkg"><strong>macOS installer</strong></a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-Setup.exe"><strong>Windows installer</strong></a>
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-macOS.pkg"><strong>macOS installer</strong></a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-Setup.exe"><strong>Windows installer</strong></a>
 </p>
 <p align="center">
-  ZIP downloads　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-macOS.zip">macOS</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-x64.zip">Windows x64</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-ARM64.zip">Windows ARM64</a>
+  ZIP downloads　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-macOS.zip">macOS</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-x64.zip">Windows x64</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-ARM64.zip">Windows ARM64</a>
 </p>
 
 <picture>
@@ -16,7 +16,7 @@
   <img alt="Small and medium Codex widgets showing weekly quota, tokens used today, daily limit progress, and a live usage chart" src="media/v2.26.0/desktop.png" width="100%">
 </picture>
 
-<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.28.0">What’s new in 2.28.0 (Chinese)</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/QuotaReader-1.3.0.zip">Optional browser extension</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">All releases</a></p>
+<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.28.1">What’s new in 2.28.1 (Chinese)</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/QuotaReader-1.3.0.zip">Optional browser extension</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">All releases</a></p>
 
 ## Get started
 
@@ -25,6 +25,8 @@
 3. **Pick your platforms.** Choose one or more. The first platform you select becomes your default. To switch platforms or accounts, click the platform name at the top of **Usage Overview** (用量概览).
 
 **Upgrading?** Check for updates under **Settings → General → Software Update** (设置 → 通用 → 软件更新). Your devices, history and alerts carry over. If you still use 2.12, install this update manually.
+
+**Blank Mac widget after an update?** Update to 2.28.1 and open CodexMeter. The app checks for a widget still running from the previous installation, registers the current extension and requests a refresh. Leave the existing widget on your desktop.
 
 ![Choose from 25 platforms. The first selection becomes your home view.](media/v2.27.0/platforms.png)
 
@@ -85,7 +87,7 @@ New installations set the daily limit to 5% of weekly quota. Alerts fire when 40
 
 **Windows 11 22H2 or later · Preview**　To use the Win + W board, install the optional extension for your processor. Add **首页用量** or **固定订阅** from the board. The floating desktop cards work without the extension.
 
-[x64 widget preview](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-Widgets-2.28.0-Windows-x64-preview.zip) · [ARM64 widget preview](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-Widgets-2.28.0-Windows-ARM64-preview.zip)
+[x64 widget preview](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-Widgets-2.28.1-Windows-x64-preview.zip) · [ARM64 widget preview](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-Widgets-2.28.1-Windows-ARM64-preview.zip)
 
 The preview is unsigned and has not been verified on a Windows PC. Use it only on a test machine. It requires [Windows App Runtime 1.8](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads-archive#windows-app-sdk-18) and administrator access. Installation affects all users of the PC. Read the included 小组件安装说明.txt before installing.
 
@@ -123,7 +125,7 @@ For any subscription except built-in Codex, you can import up to 30 days of CSV 
 <details>
 <summary>How do I sync quotas from a provider’s usage page?</summary>
 
-1. Download and unzip [QuotaReader 1.3.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/QuotaReader-1.3.0.zip). In a Chromium browser that supports Manifest V3, open the extensions page, enable **Developer mode**, and choose **Load unpacked**. Select the extracted `QuotaReader` folder.
+1. Download and unzip [QuotaReader 1.3.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/QuotaReader-1.3.0.zip). In a Chromium browser that supports Manifest V3, open the extensions page, enable **Developer mode**, and choose **Load unpacked**. Select the extracted `QuotaReader` folder.
 2. In CodexMeter, set **Remaining quota** (剩余额度) to **Automatic browser lookup** (浏览器自动查询) for the subscription. Save, click **Connect usage page** (连接用量页), and copy the connection code.
 3. Sign in to the provider’s usage page. Open the extension, check the values and units, paste the code, and click **Start automatic sync** (开启自动同步). Keep the tab open. Disconnect before switching accounts.
 

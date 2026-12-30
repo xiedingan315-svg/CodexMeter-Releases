@@ -5,10 +5,10 @@
 <p align="center">在 Mac 和 Windows 上查看 AI 额度、Token 趋势和多台电脑的用量。</p>
 
 <p align="center">
-  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-macOS.pkg"><strong>macOS 安装包</strong></a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-Setup.exe"><strong>Windows 安装程序</strong></a>
+  <a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-macOS.pkg"><strong>macOS 安装包</strong></a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-Setup.exe"><strong>Windows 安装程序</strong></a>
 </p>
 <p align="center">
-  ZIP 版　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-macOS.zip">macOS</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-x64.zip">Windows x64</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-2.28.0-Windows-ARM64.zip">Windows ARM64</a>
+  ZIP 版　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-macOS.zip">macOS</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-x64.zip">Windows x64</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-2.28.1-Windows-ARM64.zip">Windows ARM64</a>
 </p>
 
 <picture>
@@ -16,7 +16,7 @@
   <img alt="Codex 小号和中号桌面卡片，显示周额度、今日 Token、每日限额与实时趋势" src="media/v2.26.0/desktop.png" width="100%">
 </picture>
 
-<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.28.0">2.28.0 图文更新说明</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/QuotaReader-1.3.0.zip">可选浏览器扩展</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">历史版本</a></p>
+<p align="center"><a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/tag/v2.28.1">2.28.1 更新说明</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/QuotaReader-1.3.0.zip">可选浏览器扩展</a>　·　<a href="https://github.com/xiedingan315-svg/CodexMeter-Releases/releases">历史版本</a></p>
 
 ## 第一次使用
 
@@ -25,6 +25,8 @@
 3. **选择平台。** 可以多选，先选的平台会作为首页。只用 Codex 就勾选 Codex。之后点「用量概览」顶部的平台名称即可切换。
 
 **已有用户**　在「设置 → 通用 → 软件更新」检查更新。原有配对、历史记录和提醒设置会保留。若仍在使用 2.12，请先手动升级一次。
+
+**Mac 小组件一片空白？** 更新到 2.28.1 并打开用量计。新版会检查升级后残留的旧扩展，重新注册当前小组件并请求刷新。原有卡片可保留在桌面上。
 
 ![在 25 个平台中选择常用服务，首次勾选的服务将作为首页](media/v2.27.0/platforms.png)
 
@@ -85,7 +87,7 @@ Antigravity 的用量可单独查看。如需跨设备汇总，请在同一设�
 
 **Windows 11 22H2 及以上 · 测试版**　需要在 Win + W 面板查看用量时，可另装与主程序架构一致的扩展。安装后在面板中添加「首页用量」或「固定订阅」。原有桌面卡片无需安装扩展。
 
-[小组件 x64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-Widgets-2.28.0-Windows-x64-preview.zip) · [小组件 ARM64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/CodexMeter-Widgets-2.28.0-Windows-ARM64-preview.zip)
+[小组件 x64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-Widgets-2.28.1-Windows-x64-preview.zip) · [小组件 ARM64 预览包](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/CodexMeter-Widgets-2.28.1-Windows-ARM64-preview.zip)
 
 预览扩展尚未签名，未在 Windows 真机验证，仅供测试。需要 [Windows App Runtime 1.8](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads-archive#windows-app-sdk-18) 和管理员权限，安装会影响本机所有用户。请先阅读包内的「小组件安装说明.txt」。
 
@@ -121,7 +123,7 @@ Antigravity 的用量可单独查看。如需跨设备汇总，请在同一设�
 <details>
 <summary>如何从官网用量页同步额度？</summary>
 
-1. 下载并解压 [QuotaReader 1.3.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.0/QuotaReader-1.3.0.zip)。在支持 Manifest V3 的 Chromium 浏览器扩展管理页，开启开发者模式，加载解压后的 `QuotaReader` 文件夹。
+1. 下载并解压 [QuotaReader 1.3.0](https://github.com/xiedingan315-svg/CodexMeter-Releases/releases/download/v2.28.1/QuotaReader-1.3.0.zip)。在支持 Manifest V3 的 Chromium 浏览器扩展管理页，开启开发者模式，加载解压后的 `QuotaReader` 文件夹。
 2. 在用量计中将该订阅的「剩余额度」设为「浏览器自动查询」，保存后点「连接用量页」。
 3. 登录官方用量页，打开扩展，核对要同步的数字和单位。粘贴连接码后开启同步，保留此标签页。切换账号前先断开连接。
 
